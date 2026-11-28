@@ -6,7 +6,7 @@ A practice project where I built an interactive Power BI dashboard on mobile pho
 
 ![Dashboard](images/mobile-sales-dashboard.png)
 
-![Demo](images/Interactive-Dashboard.mp4)
+https://github.com/user-attachments/assets/f6e84ab8-97e1-4eeb-a64e-58544ab02a38
 
 ## What the Dashboard Shows
 
