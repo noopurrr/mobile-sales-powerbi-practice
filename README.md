@@ -4,9 +4,9 @@ A practice project where I built an interactive Power BI dashboard on mobile pho
 
 ## Dashboard Preview
 
-![Dashboard](images/dashboard.png)
+![Dashboard](images/mobile-sales-dashboard.png)
 
-![Demo](images/demo.gif)
+![Demo](images/Interactive-Dashboard.mp4)
 
 ## What the Dashboard Shows
 
@@ -49,4 +49,4 @@ A practice project where I built an interactive Power BI dashboard on mobile pho
 ## Credits
 
 - Tutorial: https://youtu.be/KdC5R7oPCAI
-- Dataset: https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IWk9aUFFla2pBekIyVWo2WVVNX1FEa3xBQnJ0NjluWlBRLVdmSmJHemJDcG45dmx6VHlWNnUxQUFyVGFvZGRTMk1ucjJiRGVqUDNvbXJsb2dlTWo3OVlkeUtmS3Q1Vm8xQURiczVTZ0dZMjhFU1ptWC0teWQ1S0Itd0tJ&q=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D13FB_lHNCU5PoY9WgddyRcZGP_uJlOMVM&v=KdC5R7oPCAI
+- Dataset: https://github.com/SatishDhawale/Power-BI-7-Hours-Masterclass-Practice-Files-with-Project
