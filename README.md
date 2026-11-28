@@ -31,7 +31,7 @@ https://github.com/user-attachments/assets/f6e84ab8-97e1-4eeb-a64e-58544ab02a38
 
 - Power BI Desktop
 - DAX
-- Dataset from the tutorial (CSV/Excel)
+- Dataset from the tutorial (Excel)
 
 ## What I Practiced
 
@@ -43,7 +43,7 @@ https://github.com/user-attachments/assets/f6e84ab8-97e1-4eeb-a64e-58544ab02a38
 ## Files
 
 - `MobileSales.pbix` - the Power BI file
-- `data/` - dataset
+- `Day - 30 - Mobile Sales Data.xlsx` - dataset
 - `images/` - screenshot and demo video
 
 ## Credits
